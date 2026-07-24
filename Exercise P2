@@ -31,5 +31,43 @@ Output:
 
 Even test: num % 2 == 0 — remainder after division by 2 is zero.
 
+------------------------
+
+s = input("Enter a string: ")
+
+is_palindrome = True
+for i in range(len(s) // 2):
+    if s[i] != s[len(s) - 1 - i]:
+        is_palindrome = False
+        break
+
+if is_palindrome:
+    print("Palindrome")
+else:
+    print("Not a palindrome")
+
+------------------------------------
+s = input("Enter a string: ")
+
+count = 0
+for ch in s:
+    if ch == ' ':
+        count += 1
+
+print("Spaces:", count)
+
+---------------------------------------------
+s = input("Enter a string: ")
+
+reversed_s = ''
+for ch in s:
+    reversed_s = ch + reversed_s
+
+print(reversed_s)
+------------------------------------
+reversed_s = ''
+for i in range(len(s) - 1, -1, -1):
+    reversed_s += s[i]
+
 
 
