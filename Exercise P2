@@ -70,4 +70,18 @@ for i in range(len(s) - 1, -1, -1):
     reversed_s += s[i]
 
 
+---------------------
+s = input("Enter a string: ")
+
+vowels = 'aeiouAEIOU'
+count = 0
+found = ''
+
+for ch in s:
+    if ch in vowels:
+        count += 1
+        found += ch
+
+print("Vowel count:", count)
+print("Vowels:", found)
 
