@@ -1,0 +1,35 @@
+Exercise 1 — this is the exact code from your previous cell:
+
+python
+while True:
+    x = int(input("Enter a number: "))
+
+    if x == 5:
+        break
+
+    if x % 4 == 0:
+        continue
+
+    print(x ** 2)
+
+
+Exercise 2:
+
+python
+numbers = [1, 4, 7, 10, 13, 16, 19, 22]
+
+for num in numbers:
+    if num % 2 == 0:
+        print(num)
+
+Output:
+
+4
+10
+16
+22
+
+Even test: num % 2 == 0 — remainder after division by 2 is zero.
+
+
+
